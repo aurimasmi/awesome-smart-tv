@@ -1,0 +1,19 @@
+README.md
+  s_faf8a97c55ccd5::t_568ac56436553b 133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b3ea843430804d23e5bb5e396f17c08850e747c",
+  "prompts": {},
+  "sessions": {
+    "s_faf8a97c55ccd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3f3aba06-d828-43b1-b9e4-e3a016aa6d43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Aurimas Mickys <aurimasmickys@gmail.com>"
+    }
+  }
+}
